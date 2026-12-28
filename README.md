@@ -1,4 +1,11 @@
-<!-- Add the custom workstation banner here once ai-workstation-cover.png has been uploaded. -->
+![AI-generated illustration of my AI engineering workstation](ai-workstation-cover.png)
+
+<p align="center"><sub>AI-generated illustration of my AI engineering workflow</sub></p>
+
+<p align="center">
+  <img src="my_profile.jpg" alt="Arif Miah" width="120">
+</p>
+
 <div align="center">
 
 # Arif Miah
