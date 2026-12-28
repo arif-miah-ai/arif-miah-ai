@@ -1,18 +1,19 @@
-![AI-generated illustration of my AI engineering workstation](ai-workstation-cover.png)
-
-<p align="center"><sub>AI-generated illustration of my AI engineering workflow</sub></p>
-
-<p align="center">
-  <img src="my_profile.jpg" alt="Arif Miah" width="120">
-</p>
+<table width="100%">
+  <tr>
+    <td width="40%" valign="middle">
+      <h1><img src="my_profile.jpg" alt="Arif Miah portrait" width="64" align="middle"> Arif Miah</h1>
+      <p><strong>AI Engineer</strong><br>Machine Learning · Computer Vision · Generative AI</p>
+      <p>Building end-to-end AI systems, from data to deployment.</p>
+    </td>
+    <td width="60%" align="center" valign="middle">
+      <img src="ai-workstation-cover.png" alt="AI-generated illustration of my AI engineering workstation" width="100%">
+      <br>
+      <sub>AI-generated workflow illustration</sub>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-# Arif Miah
-
-### AI Engineer · Machine Learning · Computer Vision · Generative AI
-
-**From data and experiments to deployable AI applications.**
 
 <a href="https://www.linkedin.com/in/arif-miahai/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://www.kaggle.com/miadul"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
